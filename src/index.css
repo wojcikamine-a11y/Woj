@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Leaflet custom pin colors */
+.pin-not_home { filter: hue-rotate(200deg) brightness(0.8); }
+.pin-not_interested { filter: hue-rotate(0deg) saturate(3); }
+.pin-follow_up { filter: hue-rotate(30deg) saturate(4) brightness(1.1); }
+.pin-quoted { filter: hue-rotate(200deg) saturate(3) brightness(1.1); }
+.pin-closed { filter: hue-rotate(100deg) saturate(3) brightness(0.85); }
+
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+  z-index: 0;
+}
+
+/* Custom marker styles */
+.custom-marker {
+  width: 32px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
+  border: 2px solid white;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+  cursor: pointer;
+}
+
+.custom-marker > span {
+  transform: rotate(45deg);
+  font-size: 14px;
+}
+
+/* Signature canvas */
+.sig-canvas {
+  border: 2px dashed #94a3b8;
+  border-radius: 8px;
+  cursor: crosshair;
+  background: #f8fafc;
+  touch-action: none;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #f1f5f9; }
+::-webkit-scrollbar-thumb { background: #94a3b8; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #64748b; }
